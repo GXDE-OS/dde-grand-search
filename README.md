@@ -14,7 +14,6 @@ Deepin Grand Search is a basic search tool developed by Deepin Technology,featur
   * deepin-desktop-schemas
   * dde-daemon
   * startdde
-  * deepin-anything-server
 
 ### Build dependencies
 

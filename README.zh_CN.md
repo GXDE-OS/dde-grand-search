@@ -14,7 +14,6 @@
   * deepin-desktop-schemas
   * dde-daemon
   * startdde
-  * deepin-anything-server
 
 ### 编译依赖
 
